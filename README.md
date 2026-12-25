@@ -1,7 +1,7 @@
 <h1 align="center">NestJS CRUD Demo</h1>
 
 <p align="center">
-  🚀 A simple CRUD application to understand the core working of NestJS
+  🚀 A simple CRUD application that shows how NestJS works
 </p>
 
 <hr/>
@@ -11,15 +11,15 @@
 <p>
   This project is a <strong>demonstration of a CRUD application</strong> built using
   <strong>NestJS</strong>.  
-  It is created to understand the <strong>core architecture</strong> of a Nest application
-  including modules, controllers, and services.
+  It was created to explain the <strong>core architecture</strong> of a Nest application,
+  including modules, controllers and services.
 </p>
 
 <hr/>
 
 <h2>⚙️ NestJS Setup</h2>
 
-<h3>Install NestJS CLI (Global)</h3>
+<h3>Install the NestJS CLI (Global)</h3>
 
 <pre>
 <code>
@@ -39,7 +39,7 @@ nest new project-name
 
 <h2>📦 Project Setup</h2>
 
-<p>Install project dependencies:</p>
+<p>Install the project dependencies:</p>
 
 <pre>
 <code>
@@ -60,6 +60,7 @@ pnpm run start
 pnpm run start:dev
 
 # production
+pnpm run build
 pnpm run start:prod
 </code>
 </pre>
@@ -81,13 +82,13 @@ pnpm run start:prod
   <br/>
   <li>
     <strong>Service (Provider)</strong><br/>
-    Contains business logic and database operations
+    Contains the business logic
   </li>
 </ul>
 
 <hr/>
 
-<h2>🛠 Generate CRUD Resource</h2>
+<h2>🛠 Generate a CRUD Resource</h2>
 
 <p>
   To generate a complete CRUD structure (module, controller, service):
@@ -107,6 +108,16 @@ nest g resource users --no-spec
   <li>Users Service</li>
   <li>Basic CRUD endpoints</li>
 </ul>
+
+<h3>Endpoints in This Project</h3>
+
+| Method | Endpoint | Purpose |
+| --- | --- | --- |
+| POST | `/users` | Create a user |
+| GET | `/users` | Get all users |
+| GET | `/users/:id` | Get one user |
+| PATCH | `/users/:id` | Update a user |
+| DELETE | `/users/:id` | Delete a user |
 
 <hr/>
 
@@ -128,5 +139,5 @@ pnpm run test:cov
 <hr/>
 
 <p align="center">
-  ⭐ Built to understand NestJS fundamentals using a simple CRUD example
+  ⭐ Built to explain NestJS fundamentals with a simple CRUD example
 </p>
